@@ -64,6 +64,11 @@ You can download the latest compiled versions of the game for Windows and Androi
 
 ---
 
+# Footages / تصاویر
+[![game-intro.gif](https://i.postimg.cc/7L8TCCbf/game-intro.gif)](https://postimg.cc/dh60pV2Y)
+اینترو بازی - game intro
+---
+
 ## ⚠️ Notice / توجه
 
 **EN:** This repository only hosts the compiled, playable builds of the game. The source code is proprietary and is not open-source.  
