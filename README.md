@@ -75,4 +75,4 @@ You can download the latest compiled versions of the game for Windows and Androi
 **FA:** این مخزن گیت‌هاب تنها شامل نسخه‌های کامپایل‌شده و قابل اجرای بازی است. سورس‌کد پروژه به صورت اختصاصی نگهداری می‌شود و متن‌باز (Open-Source) نیست.
 
 ---
-*Copyright © 2024. All rights reserved. / تمامی حقوق محفوظ است.*
+*Copyright © 2026. All rights reserved. / تمامی حقوق محفوظ است.*
